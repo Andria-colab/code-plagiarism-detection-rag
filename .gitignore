@@ -24,9 +24,7 @@ ENV/
 *.nbconvert.ipynb
 
 # Indexes & artifacts (large generated files)
-indexes/*.bin
-indexes/*.npy
-indexes/*.pkl
+indexes/
 
 # Results
 results/*.png
