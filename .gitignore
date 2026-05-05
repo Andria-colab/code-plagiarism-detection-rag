@@ -1,0 +1,45 @@
+# Environment & secrets
+.env
+.env.local
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Indexes & artifacts (large generated files)
+indexes/*.bin
+indexes/*.npy
+indexes/*.pkl
+
+# Results
+results/*.png
+results/*.json
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data
+data/reference_corpus/repo_*/
